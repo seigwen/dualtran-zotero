@@ -1,5 +1,8 @@
 # DualTran Translate for Zotero
 
+**Open source (MPL-2.0)** — audit it, build it, or point the AI engine at any OpenAI-compatible
+endpoint: https://github.com/seigwen/dualtran-zotero
+
 Translate what you are reading without losing the source:
 
 - **A paper's title and abstract** — from the item list, into a child note, by replacing the
