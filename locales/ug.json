@@ -55,5 +55,9 @@
   "reader.loading": "تەرجىمە قىلىنىۋاتىدۇ…",
   "reader.note": "خاتىرە",
   "reader.sticky": "چاپلاق خاتىرە",
-  "reader.title": "DualTran"
+  "reader.title": "DualTran",
+  "btnFeedback": "بىر مەسىلىنى دوكلات قىلىڭ",
+  "feedbackIntro": "خاتالىق بايقىدىڭىزمۇ؟ GitHub تە نەشرىڭىز ۋە سىستېمىڭىز تولدۇرۇلغان ھالدا مەسىلە ئېچىڭ — ياكى بىزگە ئېلخەت ئەۋەتسىڭىزمۇ بولىدۇ.",
+  "feedbackOpenIssue": "GitHub مەسىلىسى ئېچىش",
+  "feedbackSendEmail": "ئېلخەت ئەۋەتىش"
 }

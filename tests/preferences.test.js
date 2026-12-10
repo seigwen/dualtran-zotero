@@ -17,6 +17,7 @@ const require = createRequire(import.meta.url);
 
 const catalog = require(resolve(root, "content/catalog.js"));
 const languages = require(resolve(root, "content/languages.js"));
+const feedback = require(resolve(root, "content/feedback.js"));
 const pane = require(resolve(root, "content/preferences.js"));
 
 const RAW = JSON.parse(readFileSync(resolve(root, "tests/fixtures/conformance/models-dev-sample.json"), "utf8"));
@@ -26,6 +27,7 @@ const PREFIX = "extensions.zotero.dualtran.";
 
 globalThis.DualTranCatalog = catalog;
 globalThis.DualTranLanguages = languages;
+globalThis.DualTranFeedback = feedback;
 
 /* ------------------------------------------------------------------ DOM stub */
 
@@ -131,10 +133,15 @@ function fakeIo(options = {}) {
   const values = new Map(Object.entries(options.prefs || {}));
   const userValues = new Set(Object.keys(options.prefs || {}).filter((key) => !(options.defaults || []).includes(key)));
   const requests = [];
+  const opened = [];
   const io = {
     values,
     userValues,
     requests,
+    opened,
+    version: options.version || "0.2.2",
+    platform: options.platform || "Linux",
+    launchURL: (url) => opened.push(url),
     getPref: (key) => (values.has(key) ? values.get(key) : undefined),
     setPref: (key, value) => {
       values.set(key, value);
@@ -623,5 +630,26 @@ describe("start()", () => {
     expect(doc.getElementById("model").value).toBe("deepseek-v4-flash");
     expect(doc.getElementById("endpoint").value).toBe("https://proxy.example/v1");
     expect(doc.getElementById("target").value).toBe("ja");
+  });
+});
+
+/* --------------------------------------------------------------- feedback */
+
+describe("feedback channel (FEEDBACK SPEC 1.0.0)", () => {
+  it("labels the pane's entry from the dictionary", async () => {
+    const { doc } = await open();
+    expect(doc.elements["i18n:btnFeedback"]).toBeTruthy();
+    expect(doc.elements["i18n:btnFeedback"].textContent).toBe(EN.btnFeedback);
+    expect(doc.elements["i18n:feedbackIntro"].textContent).toBe(EN.feedbackIntro);
+  });
+
+  it("opens the pre-filled issue and the mailto fallback on click", async () => {
+    const { io, doc } = await open();
+    doc.elements.feedbackIssue.fire("click");
+    doc.elements.feedbackEmail.fire("click");
+    expect(io.opened).toHaveLength(2);
+    expect(io.opened[0]).toMatch(/^https:\/\/github\.com\/seigwen\/dualtran-zotero\/issues\/new\?/);
+    expect(io.opened[0]).toContain(encodeURIComponent("Zotero"));
+    expect(io.opened[1]).toMatch(/^mailto:seigwen@gmail\.com\?/);
   });
 });

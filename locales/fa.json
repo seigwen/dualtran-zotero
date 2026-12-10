@@ -55,5 +55,9 @@
   "reader.loading": "در حال ترجمه…",
   "reader.note": "یادداشت",
   "reader.sticky": "یادداشت چسبان",
-  "reader.title": "DualTran"
+  "reader.title": "DualTran",
+  "btnFeedback": "یک مشکل را گزارش کنید",
+  "feedbackIntro": "باگ پیدا کردید؟ یک ایشو در GitHub باز کنید که نسخه و سیستم شما از قبل در آن پر شده باشد — یا به‌جایش به ما ایمیل بزنید",
+  "feedbackOpenIssue": "باز کردن یک مورد در GitHub",
+  "feedbackSendEmail": "ارسال ایمیل"
 }

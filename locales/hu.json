@@ -55,5 +55,9 @@
   "reader.loading": "Fordítás…",
   "reader.note": "Jegyzet",
   "reader.sticky": "Ragadós jegyzet",
-  "reader.title": "DualTran"
+  "reader.title": "DualTran",
+  "btnFeedback": "Probléma bejelentése",
+  "feedbackIntro": "Hibát talált? Nyisson GitHub-issue-t az verzió és rendszer már kitöltve — vagy írjon nekünk e-mailt helyette.",
+  "feedbackOpenIssue": "GitHub-hiba megnyitása",
+  "feedbackSendEmail": "E-mail küldése"
 }

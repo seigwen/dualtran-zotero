@@ -55,5 +55,9 @@
   "reader.loading": "翻訳中…",
   "reader.note": "ノート",
   "reader.sticky": "付箋",
-  "reader.title": "DualTran"
+  "reader.title": "DualTran",
+  "btnFeedback": "問題の報告",
+  "feedbackIntro": "バグを見つけましたか？バージョンとシステムを入力済みの状態でGitHub issueを作成するか、メールでお知らせください",
+  "feedbackOpenIssue": "GitHub issueを開く",
+  "feedbackSendEmail": "メールを送信"
 }

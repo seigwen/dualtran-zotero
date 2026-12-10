@@ -55,5 +55,9 @@
   "reader.loading": "מתרגם…",
   "reader.note": "פתק",
   "reader.sticky": "פתק דביק",
-  "reader.title": "DualTran"
+  "reader.title": "DualTran",
+  "btnFeedback": "לדווח על בעיה",
+  "feedbackIntro": "מצאתם באג? פתחו issue ב-GitHub כשהגרסה והמערכת שלכם כבר ממולאות — או שלחו לנו אימייל במקום",
+  "feedbackOpenIssue": "פתיחת בעיה ב-GitHub",
+  "feedbackSendEmail": "שליחת אימייל"
 }

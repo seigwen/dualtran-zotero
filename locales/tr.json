@@ -55,5 +55,9 @@
   "reader.loading": "Çeviriliyor…",
   "reader.note": "Not",
   "reader.sticky": "Yapışkan not",
-  "reader.title": "DualTran"
+  "reader.title": "DualTran",
+  "btnFeedback": "Bir sorun bildir",
+  "feedbackIntro": "Bir hata mı buldunuz? Sürümünüz ve sisteminiz önceden doldurulmuş olarak GitHub'da bir sorun bildirin — veya bunun yerine bize e-posta gönderin",
+  "feedbackOpenIssue": "GitHub sorunu aç",
+  "feedbackSendEmail": "E-posta gönder"
 }

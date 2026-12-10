@@ -55,5 +55,9 @@
   "reader.loading": "Μετάφραση…",
   "reader.note": "Σημείωση",
   "reader.sticky": "Αυτοκόλλητη σημείωση",
-  "reader.title": "DualTran"
+  "reader.title": "DualTran",
+  "btnFeedback": "Αναφορά προβλήματος",
+  "feedbackIntro": "Βρήκατε κάποιο σφάλμα; Ανοίξτε ένα ζήτημα στο GitHub με την έκδοση και το σύστημά σας ήδη συμπληρωμένα — ή στείλτε μας email.",
+  "feedbackOpenIssue": "Άνοιγμα ζητήματος στο GitHub",
+  "feedbackSendEmail": "Αποστολή email"
 }

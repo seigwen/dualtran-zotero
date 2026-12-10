@@ -55,5 +55,9 @@
   "reader.loading": "Překládání…",
   "reader.note": "Poznámka",
   "reader.sticky": "Nalepovací poznámka",
-  "reader.title": "DualTran"
+  "reader.title": "DualTran",
+  "btnFeedback": "Nahlásit problém",
+  "feedbackIntro": "Našli jste chybu? Otevřete issue na GitHubu s již vyplněnou verzí a systémem — nebo nám napište e-mailem.",
+  "feedbackOpenIssue": "Otevřít issue na GitHubu",
+  "feedbackSendEmail": "Poslat e-mail"
 }

@@ -55,5 +55,9 @@
   "reader.loading": "Se traduce…",
   "reader.note": "Notă",
   "reader.sticky": "Notă adezivă",
-  "reader.title": "DualTran"
+  "reader.title": "DualTran",
+  "btnFeedback": "Raportează o problemă",
+  "feedbackIntro": "Ai găsit o eroare? Deschide un tichet pe GitHub cu versiunea și sistemul deja completate — sau trimite-ne un e-mail",
+  "feedbackOpenIssue": "Deschideți un tichet pe GitHub",
+  "feedbackSendEmail": "Trimiteți un e-mail"
 }

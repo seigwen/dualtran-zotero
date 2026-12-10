@@ -55,5 +55,9 @@
   "pref.customProvider": "Custom provider",
   "providerPlaceholder": "Select a provider",
   "providerRequiredForModel": "Select a provider first",
-  "providerRequiredError": "Choose an AI provider in settings before translating."
+  "providerRequiredError": "Choose an AI provider in settings before translating.",
+  "btnFeedback": "Report a problem",
+  "feedbackIntro": "Found a bug? Open a GitHub issue with your version and system already filled in — or email us instead.",
+  "feedbackOpenIssue": "Open a GitHub issue",
+  "feedbackSendEmail": "Send an email"
 }

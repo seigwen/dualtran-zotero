@@ -1,0 +1,14 @@
+{
+  "spec": "1.0.0",
+  "host": "dualtran-zotero",
+  "displayName": "Zotero",
+  "repo": "seigwen/dualtran-zotero",
+  "email": "seigwen@gmail.com",
+  "i18nKeys": [
+    "btnFeedback",
+    "feedbackIntro",
+    "feedbackOpenIssue",
+    "feedbackSendEmail"
+  ],
+  "platformLimits": []
+}
