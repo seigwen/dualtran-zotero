@@ -55,5 +55,9 @@
   "reader.loading": "Bezig met vertalen…",
   "reader.note": "Notitie",
   "reader.sticky": "Plaknotitie",
-  "reader.title": "DualTran"
+  "reader.title": "DualTran",
+  "btnFeedback": "Meld een probleem",
+  "feedbackIntro": "Een bug gevonden? Open een GitHub-issue met je versie en systeem al ingevuld — of stuur ons een e-mail",
+  "feedbackOpenIssue": "Een GitHub-issue openen",
+  "feedbackSendEmail": "Een e-mail verzenden"
 }

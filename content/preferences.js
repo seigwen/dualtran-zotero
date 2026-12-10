@@ -355,6 +355,10 @@ function statusText(t, state) {
     const apiKey = el("apiKey");
     const refresh = el("refresh");
     const status = el("status");
+    const feedbackIssue = el("feedbackIssue");
+    const feedbackEmail = el("feedbackEmail");
+    const feedback = root.DualTranFeedback;
+    const feedbackInfo = () => ({ version: io.version || "0.0.0", platform: io.platform || "unknown" });
 
     // R5: every label comes from the dictionary, never from the markup's English fallback.
     for (const node of nodesWithAttribute(doc, "data-i18n")) {
@@ -511,6 +515,20 @@ function statusText(t, state) {
       [apiKey, "input", onApiKeyInput],
       [apiKey, "change", onApiKeyInput],
       [refresh, "click", onRefresh],
+      [
+        feedbackIssue,
+        "click",
+        function () {
+          if (feedback && io.launchURL) io.launchURL(feedback.buildIssueUrl(feedbackInfo()));
+        },
+      ],
+      [
+        feedbackEmail,
+        "click",
+        function () {
+          if (feedback && io.launchURL) io.launchURL(feedback.buildMailtoUrl(feedbackInfo()));
+        },
+      ],
     ];
     for (const [node, type, handler] of listeners) {
       if (node && node.addEventListener) node.addEventListener(type, handler);
@@ -550,6 +568,11 @@ function statusText(t, state) {
     if (!window.DualTranI18n && rootURI && Services && Services.scriptloader) {
       Services.scriptloader.loadSubScript(rootURI + "content/i18n.js", window);
     }
+    // FEEDBACK SPEC 1.0.0: the pane's URL builders live in their own script so
+    // the pane and the gate evaluate exactly the same file.
+    if (!window.DualTranFeedback && rootURI && Services && Services.scriptloader) {
+      Services.scriptloader.loadSubScript(rootURI + "content/feedback.js", window);
+    }
 
     const i18n = window.DualTranI18n || root.DualTranI18n;
     const load = async (code) => JSON.parse(await zotero.File.getResourceAsync(rootURI + "locales/" + code + ".json"));
@@ -575,6 +598,17 @@ function statusText(t, state) {
         }
       },
       request: (method, url, params) => zotero.HTTP.request(method, url, params),
+      // Feedback destinations open in the user's browser (F4: click-driven).
+      launchURL: (url) => {
+        if (typeof zotero.launchURL === "function") {
+          zotero.launchURL(url);
+          return;
+        }
+        const main = typeof zotero.getMainWindow === "function" ? zotero.getMainWindow() : null;
+        if (main) main.open(url, "_blank");
+      },
+      version: zotero.DualTranVersion || "",
+      platform: zotero.isWin ? "Windows" : zotero.isMac ? "macOS" : zotero.isLinux ? "Linux" : "unknown",
     };
 
     return mount(window.document, io, { t: (key, params) => i18n.t(key, params) });

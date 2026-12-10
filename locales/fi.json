@@ -55,5 +55,9 @@
   "reader.loading": "Käännetään…",
   "reader.note": "Muistiinpano",
   "reader.sticky": "Muistilappu",
-  "reader.title": "DualTran"
+  "reader.title": "DualTran",
+  "btnFeedback": "Ilmoita ongelmasta",
+  "feedbackIntro": "Löysitkö virheen? Avaa GitHub-issue, johon versionsi ja järjestelmäsi on jo täytetty — tai lähetä meille sähköpostia.",
+  "feedbackOpenIssue": "Avaa GitHub-ongelma",
+  "feedbackSendEmail": "Lähetä sähköpostia"
 }

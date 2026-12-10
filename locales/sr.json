@@ -55,5 +55,9 @@
   "reader.loading": "Prevodim…",
   "reader.note": "Beleška",
   "reader.sticky": "Lepljiva beleška",
-  "reader.title": "DualTran"
+  "reader.title": "DualTran",
+  "btnFeedback": "Пријавите проблем",
+  "feedbackIntro": "Pronašli ste grešku? Otvorite GitHub issue sa već popunjenom verzijom i sistemom — ili nam pišite imejlom",
+  "feedbackOpenIssue": "Otvori GitHub problem",
+  "feedbackSendEmail": "Pošalji imejl"
 }

@@ -55,5 +55,9 @@
   "reader.loading": "Notiek tulkošana…",
   "reader.note": "Piezīme",
   "reader.sticky": "Piezīmju lapiņa",
-  "reader.title": "DualTran"
+  "reader.title": "DualTran",
+  "btnFeedback": "Ziņot par problēmu",
+  "feedbackIntro": "Atradāt kļūdu? Atveriet GitHub problēmu ar jau aizpildītu versiju un sistēmu — vai arī rakstiet mums pa e-pastu.",
+  "feedbackOpenIssue": "Atvērt GitHub problēmu",
+  "feedbackSendEmail": "Sūtīt e-pastu"
 }

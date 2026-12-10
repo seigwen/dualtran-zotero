@@ -695,6 +695,7 @@ async function startup({ id, version, rootURI }) {
   await Zotero.initializationPromise;
   // The pane's script is evaluated in another window scope, so it finds the add-on by this URI.
   Zotero.DualTranRootURI = rootURI;
+  Zotero.DualTranVersion = version;
   Services.scriptloader.loadSubScript(rootURI + "content/i18n.js", this);
   Services.scriptloader.loadSubScript(rootURI + "content/translate.js", this);
   // Request-time reasoning resolves against the catalogue cache the pane writes (product rule R4).

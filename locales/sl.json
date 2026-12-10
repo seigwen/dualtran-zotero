@@ -55,5 +55,9 @@
   "reader.loading": "Prevajanje…",
   "reader.note": "Opomba",
   "reader.sticky": "Lepljivi listek",
-  "reader.title": "DualTran"
+  "reader.title": "DualTran",
+  "btnFeedback": "Prijavite težavo",
+  "feedbackIntro": "Našli ste hrošča? Odprite težavo na GitHubu z že izpolnjeno različico in sistemom – ali pa nam raje pišite po e-pošti.",
+  "feedbackOpenIssue": "Odpri težavo na GitHub",
+  "feedbackSendEmail": "Pošlji e-poštno sporočilo"
 }

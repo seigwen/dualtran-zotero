@@ -11,7 +11,9 @@
     "build": "node scripts/build.mjs",
     "i18n:translate": "node scripts/i18n-translate.mjs",
     "conformance": "node scripts/conformance/run.mjs",
-    "i18n:merge": "node scripts/i18n-merge-missing.mjs"
+    "i18n:merge": "node scripts/i18n-merge-missing.mjs",
+    "feedback": "vitest run tests/feedback.test.js",
+    "verify": "npm test && npm run conformance && npm run feedback"
   },
   "keywords": [
     "zotero",

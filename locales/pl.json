@@ -55,5 +55,9 @@
   "reader.loading": "Tłumaczenie…",
   "reader.note": "Notatka",
   "reader.sticky": "Notatka samoprzylepna",
-  "reader.title": "DualTran"
+  "reader.title": "DualTran",
+  "btnFeedback": "Zgłoś problem",
+  "feedbackIntro": "Znalazłeś błąd? Otwórz zgłoszenie na GitHubie z już wypełnioną wersją i systemem — albo napisz do nas e-mailem",
+  "feedbackOpenIssue": "Otwórz zgłoszenie na GitHub",
+  "feedbackSendEmail": "Wyślij e-mail"
 }

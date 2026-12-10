@@ -55,5 +55,9 @@
   "reader.loading": "กำลังแปล…",
   "reader.note": "โน้ต",
   "reader.sticky": "โน้ตแปะ",
-  "reader.title": "DualTran"
+  "reader.title": "DualTran",
+  "btnFeedback": "รายงานปัญหา",
+  "feedbackIntro": "พบข้อบกพร่องใช่ไหม เปิด issue บน GitHub พร้อมเวอร์ชันและระบบที่กรอกไว้แล้ว หรือส่งอีเมลถึงเราแทน",
+  "feedbackOpenIssue": "เปิด issue บน GitHub",
+  "feedbackSendEmail": "ส่งอีเมล"
 }

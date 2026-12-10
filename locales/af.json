@@ -55,5 +55,9 @@
   "reader.loading": "Vertaal tans…",
   "reader.note": "Notisie",
   "reader.sticky": "Plaknotisie",
-  "reader.title": "DualTran"
+  "reader.title": "DualTran",
+  "btnFeedback": "Rapporteer 'n probleem",
+  "feedbackIntro": "Fout gevind? Open 'n GitHub-kwessie met jou weergawe en stelsel reeds ingevul — of stuur eerder vir ons 'n e-pos",
+  "feedbackOpenIssue": "Maak 'n GitHub-kwessie oop",
+  "feedbackSendEmail": "Stuur 'n e-pos"
 }

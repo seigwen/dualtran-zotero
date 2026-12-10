@@ -55,5 +55,9 @@
   "reader.loading": "Þýði…",
   "reader.note": "Nóta",
   "reader.sticky": "Miði",
-  "reader.title": "DualTran"
+  "reader.title": "DualTran",
+  "btnFeedback": "Tilkynna vandamál",
+  "feedbackIntro": "Fannstu villu? Opnaðu GitHub-issue með útgáfunni þinni og kerfinu þegar fyllt út — eða sendu okkur tölvupóst í staðinn.",
+  "feedbackOpenIssue": "Opna GitHub-mál",
+  "feedbackSendEmail": "Senda tölvupóst"
 }

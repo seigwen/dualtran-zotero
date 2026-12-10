@@ -55,5 +55,9 @@
   "reader.loading": "Wird übersetzt …",
   "reader.note": "Notiz",
   "reader.sticky": "Klebezettel",
-  "reader.title": "DualTran"
+  "reader.title": "DualTran",
+  "btnFeedback": "Ein Problem melden",
+  "feedbackIntro": "Einen Fehler gefunden? Öffne ein GitHub-Issue mit bereits eingetragener Version und System — oder schreib uns stattdessen eine E-Mail",
+  "feedbackOpenIssue": "GitHub-Issue öffnen",
+  "feedbackSendEmail": "E-Mail senden"
 }

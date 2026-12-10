@@ -55,5 +55,9 @@
   "reader.loading": "翻译中…",
   "reader.note": "笔记",
   "reader.sticky": "便签",
-  "reader.title": "DualTran"
+  "reader.title": "DualTran",
+  "btnFeedback": "反馈问题",
+  "feedbackIntro": "发现问题？打开已自动填入版本与系统信息的 GitHub issue，或直接发邮件给我们。",
+  "feedbackOpenIssue": "打开 GitHub issue",
+  "feedbackSendEmail": "发送邮件"
 }

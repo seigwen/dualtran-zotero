@@ -55,5 +55,9 @@
   "reader.loading": "अनुवाद हो रहा है…",
   "reader.note": "नोट",
   "reader.sticky": "स्टिकी नोट",
-  "reader.title": "DualTran"
+  "reader.title": "DualTran",
+  "btnFeedback": "समस्या के बारे में बताएं",
+  "feedbackIntro": "बग मिला? अपना संस्करण और सिस्टम पहले से भरकर GitHub पर issue खोलें — या हमें ईमेल करें।",
+  "feedbackOpenIssue": "GitHub issue खोलें",
+  "feedbackSendEmail": "ईमेल भेजें"
 }
